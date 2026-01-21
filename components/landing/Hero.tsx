@@ -1,4 +1,3 @@
-import React from 'react';
 import { Button } from 'antd';
 import Image from 'next/image';
 import Heading from '@/components/typography/Heading';
