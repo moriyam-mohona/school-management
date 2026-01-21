@@ -7,7 +7,7 @@ const Hero = () => {
   return (
     <section className="relative bg-black text-white flex flex-col md:flex-row items-center border-b border-gray-800 overflow-hidden">
       {/* Container for content */}
-      <div className="md:w-1/2 w-full flex justify-center md:justify-end bg-black z-10">
+      <div className="md:w-1/2 w-full flex justify-center items-center bg-black z-10">
           <div className="px-6 md:px-20 py-24 md:py-32 max-w-2xl w-full text-center md:text-left">
             <Heading level={1} className="text-white mb-6">
             Storage, with <br className="hidden md:block" />

@@ -27,10 +27,11 @@ const Navbar = () => {
       <div className="max-w-[1440px] mx-auto flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 text-xl font-bold font-sans hover:opacity-80 transition-opacity">
-            <div className="w-8 h-8 bg-gradient-to-tr from-[#4096ff] to-[#36cfc9] rounded-full flex items-center justify-center">
-                <span className="text-white text-xs">L</span>
+            {/* Logo Icon Placeholder - keeping it simple as per image "Shield" look */}
+            <div className="w-8 h-8 bg-white rounded-md flex items-center justify-center transform rotate-45">
+                <div className="w-4 h-4 bg-black transform -rotate-45"></div>
             </div>
-            <span>Logoipsum</span>
+            <span className="font-extrabold text-2xl tracking-tight">Logoipsum</span>
         </Link>
 
         {/* Desktop Menu */}
