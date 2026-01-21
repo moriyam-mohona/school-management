@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const schools = [
   { name: 'Heritage Academy', logo: 'https://placehold.co/200x100?text=Heritage+Academy' },
@@ -12,8 +13,8 @@ const schools = [
 const SchoolsGrid = () => {
   return (
     <section className="py-16 bg-[#fafafa]">
-      <div className="max-w-7xl mx-auto px-6 text-center">
-        <h2 className="text-3xl font-bold mb-12">Schools We Are Connected With</h2>
+      <div className="max-w-[1440px] mx-auto px-6 text-center">
+        <Heading level={2} className="text-3xl font-bold mb-12">Schools We Are Connected With</Heading>
         <div className="flex flex-wrap justify-center gap-8 items-center">
           {schools.map((school, index) => (
             <div key={index} className="bg-white p-6 rounded-lg shadow-sm w-48 h-32 flex items-center justify-center hover:shadow-md transition-shadow relative">

@@ -1,5 +1,3 @@
-import Navbar from '@/components/layout/Navbar';
-import Footer from '@/components/layout/Footer';
 import PricingHero from '@/components/pricing/PricingHero';
 import PricingSection from '@/components/landing/PricingSection';
 import PricingComparison from '@/components/pricing/PricingComparison';
@@ -12,7 +10,6 @@ export const metadata = {
 export default function PricingPage() {
   return (
     <main className="min-h-screen">
-      <Navbar />
       <PricingHero />
       <PricingSection />
       <div className="bg-white py-12">
@@ -20,7 +17,6 @@ export default function PricingPage() {
         {/* Reuse the landing page pricing tiers, maybe wrap in a container if needed */}
       </div>
       <PricingComparison />
-      <Footer />
     </main>
   );
 }

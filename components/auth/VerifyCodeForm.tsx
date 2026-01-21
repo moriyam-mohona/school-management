@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { LeftOutlined } from '@ant-design/icons';
 import { verifyCodeSchema, VerifyCodeInput } from '@/lib/validations';
+import Heading from '@/components/typography/Heading';
 
 const VerifyCodeForm = () => {
   const router = useRouter();
@@ -17,11 +18,13 @@ const VerifyCodeForm = () => {
   };
 
    const createValidator = (name: keyof VerifyCodeInput) => async (_: any, value: any) => {
+      console.log(`Validating ${name}:`, value, typeof value); // Debug log
       try {
           // Flatten standard string check
            await (verifyCodeSchema.pick({ [name]: true } as any) as any).parseAsync({ [name]: value });
            return Promise.resolve();
       } catch (err: any) {
+          console.error("Validation error:", err);
           const errorMessage = err?.errors?.[0]?.message || 'Invalid input';
           return Promise.reject(new Error(errorMessage));
       }
@@ -34,8 +37,8 @@ const VerifyCodeForm = () => {
       </Link>
       
       <div className="mb-8">
-          <h1 className="text-3xl font-bold mb-2">Verify Code</h1>
-          <p className="text-gray-500">Don&apos;t worry, happens to all of us. Enter your email below to recover your password</p>
+          <Heading level={1} className="text-3xl font-bold mb-2">Verify Code</Heading>
+          <p className="text-gray-500">Please enter the 6-digit code sent to your email.</p>
       </div>
 
       <Form layout="vertical" size="large" onFinish={onFinish} requiredMark={false}>
@@ -44,16 +47,7 @@ const VerifyCodeForm = () => {
           name="code"
           rules={[{ validator: createValidator('code') }]}
         >
-          <div className="flex justify-between gap-2">
-               {/* 
-                 Ideally this would be a multi-input OTP component, but for simplicity
-                 and AntD native limitation, using specific styled Input or simpler approach.
-                 User asked for console log mainly. I'll use a single input styled to look split or just a standard input for now
-                 to ensure functionality first, or better, the AntD OTP input if available in recent versions (5.14+). 
-                 Checking version... package.json says "antd": "^5.23.0". Perfect. AntD has OTP.
-               */}
-               <Input.OTP length={6} />
-          </div>
+          <Input.OTP length={6} size="large" style={{ width: '100%' }} />
         </Form.Item>
 
         <Form.Item>

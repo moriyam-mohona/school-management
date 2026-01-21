@@ -1,4 +1,5 @@
 import React from 'react';
+import Heading from '@/components/typography/Heading';
 
 const admins = [
     { name: 'John Alex', school: 'American University', phone: '+123-456-789', email: 'alex@example.com', image: 'https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=1887&auto=format&fit=crop' },
@@ -14,11 +15,11 @@ const admins = [
 const SchoolAdmins = () => {
   return (
     <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6 text-center mb-12">
-            <h2 className="text-3xl font-bold">School Administrators</h2>
+        <div className="max-w-[1440px] mx-auto px-6 text-center mb-12">
+            <Heading level={2} className="text-3xl font-bold">School Administrators</Heading>
         </div>
 
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="max-w-[1440px] mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {admins.map((admin, idx) => (
                 <div key={idx} className="bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
                     <div className="h-48 overflow-hidden">

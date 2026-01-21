@@ -1,5 +1,3 @@
-import Navbar from '@/components/layout/Navbar';
-import Footer from '@/components/layout/Footer';
 import AboutHero from '@/components/about/AboutHero';
 import AboutIntro from '@/components/about/AboutIntro';
 import PackingGuide from '@/components/about/PackingGuide';
@@ -14,13 +12,11 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main className="min-h-screen">
-      <Navbar />
       <AboutHero />
       <AboutIntro />
       <PackingGuide />
       <Sustainability />
       <CareersCTA />
-      <Footer />
     </main>
   );
 }

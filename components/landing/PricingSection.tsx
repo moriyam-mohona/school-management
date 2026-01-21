@@ -39,7 +39,7 @@ const PricingSection = () => {
 
     return (
         <section className="py-20 bg-white" id="pricing">
-            <div className="max-w-7xl mx-auto px-6">
+            <div className="max-w-[1440px] mx-auto px-6">
                  {/* Scrollable container for mobile responsiveness if needed, though grid is preferred */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
                     {tiers.map((tier) => (

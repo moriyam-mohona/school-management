@@ -1,13 +1,14 @@
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const PricingHero = () => {
     return (
         <section className="bg-[#e6f7f5] py-20">
-            <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div className="max-w-[1440px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 {/* Text Content */}
                 <div>
-                    <h2 className="text-2xl font-bold text-gray-800 mb-2">In Room Delivery Service Pricing</h2>
-                    <h1 className="text-5xl md:text-6xl font-black text-black mb-2">$48/<span className="text-lg font-normal text-gray-600">Item Received</span></h1>
+                    <Heading level={2} className="text-2xl font-bold text-gray-800 mb-2">In Room Delivery Service Pricing</Heading>
+                    <Heading level={1} className="text-black mb-2">$48/<span className="text-lg font-normal text-gray-600">Item Received</span></Heading>
                     
                     <div className="space-y-2 mt-8 text-xs text-gray-500">
                         <p>Sign up in minutes</p>

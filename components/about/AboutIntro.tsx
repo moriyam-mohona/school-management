@@ -1,13 +1,14 @@
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const AboutIntro = () => {
   return (
     <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row gap-16">
+        <div className="max-w-[1440px] mx-auto px-6 flex flex-col lg:flex-row gap-16">
             
             {/* Text Content */}
             <div className="flex-1">
-                <h2 className="text-4xl font-bold mb-6">About Us</h2>
+                <Heading level={2} className="text-4xl font-bold mb-6">About Us</Heading>
                 <p className="text-gray-600 mb-12 leading-relaxed">
                     Earlier to my arrival at college in 2016, I struck a deal with my parents. Although they would not pay the full price of private school tuition, they agreed to pay the equivalent cost of a state school education if I covered the remaining fee.
                 </p>

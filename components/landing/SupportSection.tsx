@@ -1,9 +1,10 @@
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const SupportSection = () => {
   return (
     <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+        <div className="max-w-[1440px] mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
              {/* Image Side */}
              <div className="flex-1 w-full max-w-sm">
                  <div className="aspect-square relative overflow-hidden rounded-full md:rounded-none">
@@ -18,7 +19,7 @@ const SupportSection = () => {
 
             {/* Text Side */}
             <div className="flex-1 text-center md:text-left">
-                <h2 className="text-4xl font-bold mb-4">Questions?</h2>
+                <Heading level={2} className="text-4xl font-bold mb-4">Questions?</Heading>
                 <p className="text-gray-500 mb-8">Our client Service Team is here to help</p>
                 
                 <div className="space-y-2">

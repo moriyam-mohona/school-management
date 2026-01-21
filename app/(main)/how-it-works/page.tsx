@@ -1,5 +1,3 @@
-import Navbar from '@/components/layout/Navbar';
-import Footer from '@/components/layout/Footer';
 import HowItWorksHero from '@/components/how-it-works/HowItWorksHero';
 import StepDetailed from '@/components/how-it-works/StepDetailed';
 
@@ -66,14 +64,12 @@ export default function HowItWorksPage() {
 
   return (
     <main className="min-h-screen bg-white">
-      <Navbar />
       <HowItWorksHero />
       <div className="flex flex-col">
         {steps.map((step, index) => (
           <StepDetailed key={index} {...step} />
         ))}
       </div>
-      <Footer />
     </main>
   );
 }

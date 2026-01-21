@@ -3,6 +3,7 @@
 import React from 'react';
 import { Collapse } from 'antd';
 import { PlusOutlined } from '@ant-design/icons';
+import Heading from '@/components/typography/Heading';
 
 const { Panel } = Collapse;
 
@@ -33,7 +34,7 @@ const FAQSection = () => {
     return (
         <section className="py-20 bg-white">
             <div className="max-w-4xl mx-auto px-6">
-                <h2 className="text-4xl font-bold text-center mb-4">FAQS</h2>
+                <Heading level={2} className="text-center mb-4">FAQS</Heading>
                 <p className="text-center text-gray-600 mb-12">Learn more about pick up, delivery, billing, customer support, and more</p>
                 
                 <Collapse 

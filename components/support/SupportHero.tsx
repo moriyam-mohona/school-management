@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const SupportHero = () => {
   return (
@@ -14,8 +15,9 @@ const SupportHero = () => {
              <div className="absolute inset-0 bg-black/40"></div>
         </div>
         
-        <div className="relative z-10 h-full flex items-center justify-center">
-            <h1 className="text-5xl md:text-6xl font-bold text-white">Support</h1>
+        <div className="relative z-10 h-full flex flex-col items-center justify-center text-center max-w-[1440px] mx-auto px-6">
+            <Heading level={1} className="text-white mb-2">Support</Heading>
+            <Heading level={2} className="text-white text-xl md:text-2xl font-normal opacity-90">We're here to help</Heading>
         </div>
     </section>
   );

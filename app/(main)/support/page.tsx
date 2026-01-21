@@ -1,5 +1,3 @@
-import Navbar from '@/components/layout/Navbar';
-import Footer from '@/components/layout/Footer';
 import SupportHero from '@/components/support/SupportHero';
 import FAQSection from '@/components/landing/FAQSection';
 import ContactForm from '@/components/support/ContactForm';
@@ -14,7 +12,6 @@ export const metadata = {
 export default function SupportPage() {
   return (
     <main className="min-h-screen">
-      <Navbar />
       <SupportHero />
       <FAQSection /> {/* FAQs are reused here per design */}
       <ContactForm />
@@ -37,8 +34,6 @@ export default function SupportPage() {
                </div>
            </div>
       </div>
-
-      <Footer />
     </main>
   );
 }

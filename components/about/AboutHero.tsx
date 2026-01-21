@@ -1,8 +1,9 @@
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const AboutHero = () => {
   return (
-    <section className="relative h-[400px]">
+    <section className="relative h-[400px] flex items-center justify-center">
         {/* Background - Replace with team/group photo from design */}
         <div className="absolute inset-0 z-0">
              <Image 
@@ -16,8 +17,8 @@ const AboutHero = () => {
              <div className="absolute inset-0 bg-black/30"></div>
         </div>
         
-        <div className="relative z-10 h-full flex items-center justify-center">
-            <h1 className="text-5xl md:text-6xl font-bold text-white">About Us</h1>
+        <div className="relative z-10 h-full flex items-center justify-center max-w-[1440px] px-6">
+            <Heading level={1} className="text-white">About Us</Heading>
         </div>
     </section>
   );

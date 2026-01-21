@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const HowItWorksHero = () => {
   return (
@@ -15,8 +16,8 @@ const HowItWorksHero = () => {
             <div className="absolute inset-0 bg-black/40"></div>
         </div>
 
-        <div className="relative z-10">
-            <h1 className="text-5xl md:text-6xl font-bold">How it work</h1>
+        <div className="relative z-10 max-w-[1440px] px-6">
+            <Heading level={1} className="font-bold text-white">How it work</Heading>
         </div>
     </section>
   );

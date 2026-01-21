@@ -1,10 +1,11 @@
 import Image from 'next/image';
 import { EnvironmentOutlined } from '@ant-design/icons';
+import Heading from '@/components/typography/Heading';
 
 const Sustainability = () => {
   return (
     <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row gap-12 items-center">
+        <div className="max-w-[1440px] mx-auto px-6 flex flex-col md:flex-row gap-12 items-center">
             
             {/* Image */}
             <div className="flex-1 w-full">
@@ -20,7 +21,7 @@ const Sustainability = () => {
 
             {/* Text Content */}
             <div className="flex-1">
-                <h2 className="text-3xl font-bold mb-2">Sustainability</h2>
+                <Heading level={2} className="text-3xl font-bold mb-2">Sustainability</Heading>
                 <h3 className="text-sm font-bold text-gray-800 mb-6 uppercase tracking-wider">Commitment to a Greener Future</h3>
                 <p className="text-gray-600 mb-8">
                     Sustainability is at the core of how we operate. We actively work routes to reduce waste and minimize waste.

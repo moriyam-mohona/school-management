@@ -1,24 +1,27 @@
 import React from 'react';
 import { Button } from 'antd';
 import Image from 'next/image';
+import Heading from '@/components/typography/Heading';
 
 const Hero = () => {
   return (
     <section className="relative bg-black text-white flex flex-col md:flex-row items-center border-b border-gray-800 overflow-hidden">
-      {/* Left Content */}
-      <div className="flex-1 px-6 md:px-20 py-24 md:py-32 z-10 flex flex-col justify-center max-w-2xl text-center md:text-left">
-        <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-6">
-          Storage, with <br className="hidden md:block" />
-          home collection <br className="hidden md:block" />
-          and delivery
-        </h1>
-        <p className="text-gray-400 text-lg md:text-xl mb-8 max-w-lg mx-auto md:mx-0">
-          We collect your stuff right from your home, store it in one of our secure storage facilities, then deliver it
-        </p>
-        <div>
-           <Button type="primary" size="large" className="h-12 px-8 text-lg bg-[#14b8a6] hover:!bg-[#0d9488] border-none font-semibold rounded-md">
-            Get Started
-          </Button>
+      {/* Container for content */}
+      <div className="md:w-1/2 w-full flex justify-center md:justify-end bg-black z-10">
+          <div className="px-6 md:px-20 py-24 md:py-32 max-w-2xl w-full text-center md:text-left">
+            <Heading level={1} className="text-white mb-6">
+            Storage, with <br className="hidden md:block" />
+            home collection <br className="hidden md:block" />
+            and delivery
+            </Heading>
+            <p className="text-gray-400 text-lg md:text-xl mb-8 max-w-lg mx-auto md:mx-0">
+            We collect your stuff right from your home, store it in one of our secure storage facilities, then deliver it
+            </p>
+            <div>
+            <Button type="primary" size="large" className="h-12 px-8 text-lg bg-[#14b8a6] hover:!bg-[#0d9488] border-none font-semibold rounded-md">
+                Get Started
+            </Button>
+            </div>
         </div>
       </div>
 
