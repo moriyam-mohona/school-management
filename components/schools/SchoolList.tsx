@@ -25,7 +25,9 @@ const SchoolList = () => {
     <section className="py-16 bg-white min-h-screen">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-8">Find Your School</h2>
+          <h2 className="text-3xl font-bold mb-8 text-black">
+            Find Your School
+          </h2>
           <div className="max-w-xl mx-auto">
             <Input
               size="large"
@@ -54,7 +56,7 @@ const SchoolList = () => {
 
         {filteredSchools.length === 0 && (
           <div className="text-center text-gray-500 mt-8">
-            No schools found matching "{searchTerm}"
+            No schools found matching &ldquo;{searchTerm}&rdquo;
           </div>
         )}
       </div>
