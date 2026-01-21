@@ -1,30 +1,32 @@
-'use client';
+"use client";
 
-import React, { useState } from 'react';
-import { Form, Input, Select, Button, Radio, Checkbox, message } from 'antd';
-import { ReadOutlined } from '@ant-design/icons';
-import Link from 'next/link';
-import { signUpSchema, SignUpInput } from '@/lib/validations';
+import React, { useState } from "react";
+import { Form, Input, Select, Button, Radio, Checkbox, message } from "antd";
+import { ReadOutlined } from "@ant-design/icons";
+import Link from "next/link";
+import { signUpSchema, SignUpInput } from "@/lib/validations";
 
 const { Option } = Select;
 
 const SignUpForm = () => {
-  const [role, setRole] = useState('student');
+  const [role, setRole] = useState("student");
 
   const createValidator = (name: keyof SignUpInput) => {
-      return async (_: any, value: any) => {
-          try {
-             await (signUpSchema.pick({ [name]: true } as any) as any).parseAsync({ [name]: value });
-             return Promise.resolve();
-          } catch (err: any) {
-              return Promise.reject(new Error(err.errors[0].message));
-          }
+    return async (_: any, value: any) => {
+      try {
+        await (signUpSchema.pick({ [name]: true } as any) as any).parseAsync({
+          [name]: value,
+        });
+        return Promise.resolve();
+      } catch (err: any) {
+        return Promise.reject(new Error(err.errors[0].message));
       }
-  }
+    };
+  };
 
   const onFinish = (values: SignUpInput) => {
-    console.log('Sign Up Form Values:', { ...values, role });
-    message.success('Account created successfully (check console)');
+    console.log("Sign Up Form Values:", { ...values, role });
+    message.success("Account created successfully (check console)");
   };
 
   return (
@@ -35,14 +37,14 @@ const SignUpForm = () => {
         layout="vertical"
         size="large"
         onFinish={onFinish}
-        initialValues={{ role: 'student' }}
+        initialValues={{ role: "student" }}
         requiredMark={false}
       >
         {/* Campus Selection */}
         <Form.Item
           name="campus"
           className="mb-8"
-          rules={[{ validator: createValidator('campus') }]}
+          rules={[{ validator: createValidator("campus") }]}
         >
           <Select
             placeholder={
@@ -64,94 +66,121 @@ const SignUpForm = () => {
           <label className="block text-lg font-bold text-gray-800 mb-3">
             Are you student or parents ?
           </label>
-          <Radio.Group 
-            value={role} 
+          <Radio.Group
+            value={role}
             onChange={(e) => setRole(e.target.value)}
             className="flex gap-4"
           >
-            <Radio.Button 
-                value="student" 
-                className={`w-24 text-center rounded-md border-0 ${role === 'student' ? '!bg-[#effcfb] !text-[#14b8a6] !border-[#14b8a6] font-bold' : 'bg-gray-50 text-gray-500'}`}
+            <Radio.Button
+              value="student"
+              className={`w-24 text-center rounded-md border-0 ${role === "student" ? "!bg-[#effcfb] !text-[#23ACA5] !border-[#23ACA5] font-bold" : "bg-gray-50 text-gray-500"}`}
             >
-                Student
+              Student
             </Radio.Button>
-            <Radio.Button 
-                value="parent" 
-                className={`w-24 text-center rounded-md border-0 ${role === 'parent' ? '!bg-[#effcfb] !text-[#14b8a6] !border-[#14b8a6] font-bold' : 'bg-gray-50 text-gray-500'}`}
+            <Radio.Button
+              value="parent"
+              className={`w-24 text-center rounded-md border-0 ${role === "parent" ? "!bg-[#effcfb] !text-[#23ACA5] !border-[#23ACA5] font-bold" : "bg-gray-50 text-gray-500"}`}
             >
-                Parent
+              Parent
             </Radio.Button>
           </Radio.Group>
         </div>
 
         {/* Name Fields */}
         <div className="flex flex-col md:flex-row gap-4 mb-2">
-            <Form.Item
+          <Form.Item
             label={<span className="font-bold text-gray-800">Fast Name</span>}
             name="firstName"
             className="flex-1"
-            rules={[{ validator: createValidator('firstName') }]}
-            >
-            <Input placeholder="Your Last name" className="bg-gray-50 h-11 border-gray-200" />
-            </Form.Item>
+            rules={[{ validator: createValidator("firstName") }]}
+          >
+            <Input
+              placeholder="Your Last name"
+              className="bg-gray-50 h-11 border-gray-200"
+            />
+          </Form.Item>
 
-            <Form.Item
+          <Form.Item
             label={<span className="font-bold text-gray-800">Last Name</span>}
             name="lastName"
             className="flex-1"
-            rules={[{ validator: createValidator('lastName') }]}
-            >
-            <Input placeholder="Your Last name" className="bg-gray-50 h-11 border-gray-200" />
-            </Form.Item>
+            rules={[{ validator: createValidator("lastName") }]}
+          >
+            <Input
+              placeholder="Your Last name"
+              className="bg-gray-50 h-11 border-gray-200"
+            />
+          </Form.Item>
         </div>
 
         <Form.Item
           label={<span className="font-bold text-gray-800">Phone Number</span>}
           name="phone"
-          rules={[{ validator: createValidator('phone') }]}
+          rules={[{ validator: createValidator("phone") }]}
         >
-          <Input placeholder="Enter Your phone number" className="bg-gray-50 h-11 border-gray-200" />
+          <Input
+            placeholder="Enter Your phone number"
+            className="bg-gray-50 h-11 border-gray-200"
+          />
         </Form.Item>
 
         <Form.Item
           label={<span className="font-bold text-gray-800">Email Address</span>}
           name="email"
-          rules={[{ validator: createValidator('email') }]}
+          rules={[{ validator: createValidator("email") }]}
         >
-          <Input placeholder="Enter your email address" className="bg-gray-50 h-11 border-gray-200" />
+          <Input
+            placeholder="Enter your email address"
+            className="bg-gray-50 h-11 border-gray-200"
+          />
         </Form.Item>
 
         <Form.Item
           label={<span className="font-bold text-gray-800">Password</span>}
           name="password"
-          rules={[{ validator: createValidator('password') }]}
+          rules={[{ validator: createValidator("password") }]}
         >
-          <Input.Password placeholder="Enter your password" className="bg-gray-50 h-11 border-gray-200" />
+          <Input.Password
+            placeholder="Enter your password"
+            className="bg-gray-50 h-11 border-gray-200"
+          />
         </Form.Item>
 
         <Form.Item
-            name="agreement"
-            valuePropName="checked"
-            rules={[{ validator: createValidator('agreement') }]}
+          name="agreement"
+          valuePropName="checked"
+          rules={[{ validator: createValidator("agreement") }]}
         >
-            <Checkbox className="text-gray-600">
-                I agree to the storage scholars <span className="text-[#14b8a6] font-bold">terms & Conditions.</span>
-                <br />
-                <span className="text-sm">I agree to receive follow-up marketing communications with additional information.</span>
-            </Checkbox>
+          <Checkbox className="text-gray-600">
+            I agree to the storage scholars{" "}
+            <span className="text-[#23ACA5] font-bold">
+              terms & Conditions.
+            </span>
+            <br />
+            <span className="text-sm">
+              I agree to receive follow-up marketing communications with
+              additional information.
+            </span>
+          </Checkbox>
         </Form.Item>
 
         <Form.Item className="mt-8">
-          <Button 
-            type="primary" 
-            htmlType="submit" 
+          <Button
+            type="primary"
+            htmlType="submit"
             size="large"
-            className="bg-[#14b8a6] hover:!bg-[#0d9488] px-8 h-12 font-bold rounded-md w-full"
+            className="bg-[#23ACA5] hover:!bg-[#0d9488] px-8 h-12 font-bold rounded-md w-full"
           >
             Create Account
           </Button>
           <div className="text-center mt-4 text-gray-500">
-             Already have an account? <Link href="/login" className="text-[#14b8a6] font-bold hover:underline">Log in</Link>
+            Already have an account?{" "}
+            <Link
+              href="/login"
+              className="text-[#23ACA5] font-bold hover:underline"
+            >
+              Log in
+            </Link>
           </div>
         </Form.Item>
       </Form>
