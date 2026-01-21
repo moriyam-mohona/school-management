@@ -31,7 +31,7 @@ const Hero = () => {
           <div className="absolute inset-0 bg-gray-800">
               {/* Use a real image here if available, for now using a placeholder color/gradient or a generated image if I had one */}
              <Image 
-                 src="https://images.unsplash.com/photo-1596236561196-6e54228964f4?q=80&w=2070&auto=format&fit=crop" 
+                 src="/images/hero.png" 
                  alt="Storage Boxes" 
                  fill
                  className="object-cover opacity-80"
