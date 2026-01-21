@@ -1,18 +1,18 @@
 import Image from "next/image";
-import { EnvironmentOutlined } from "@ant-design/icons";
-import Heading from "@/components/typography/Heading";
+import { CodepenOutlined, EnvironmentOutlined } from "@ant-design/icons";
 
 const Sustainability = () => {
   return (
     <section className="py-20 bg-white">
-      <div className="max-w-[1440px] mx-auto px-6 flex flex-col md:flex-row gap-12 items-center">
+      <div className="max-w-360 mx-auto px-6 flex flex-col md:flex-row gap-12 items-center">
         {/* Image */}
         <div className="flex-1 w-full">
-          <div className="rounded-2xl overflow-hidden shadow-lg h-[400px] relative">
+          <div className="rounded-2xl overflow-hidden shadow-lg h-100 relative">
             <Image
-              src="https://images.unsplash.com/photo-1542601906990-b4d3fb7d5c73?q=80&w=1974&auto=format&fit=crop"
+              src="/images/sustainability.png"
               alt="Sustainability"
               fill
+              priority
               className="object-cover"
             />
           </div>
@@ -20,10 +20,8 @@ const Sustainability = () => {
 
         {/* Text Content */}
         <div className="flex-1">
-          <Heading level={2} className="text-3xl font-bold mb-2">
-            Sustainability
-          </Heading>
-          <h3 className="text-sm font-bold text-gray-800 mb-6 uppercase tracking-wider">
+          <h2 className="text-4xl font-bold mb-2 text-black">Sustainability</h2>
+          <h3 className="text-lg font-bold text-gray-600 mb-6 tracking-wider">
             Commitment to a Greener Future
           </h3>
           <p className="text-gray-600 mb-8">
@@ -32,25 +30,29 @@ const Sustainability = () => {
           </p>
 
           <div className="space-y-4">
-            <div className="flex items-start gap-4 p-4 border border-gray-100 rounded-lg shadow-sm">
-              <div className="text-[#23ACA5] text-2xl mt-1">
-                <EnvironmentOutlined />
+            <div className="flex items-start gap-4 p-6 border border-gray-100 rounded-2xl shadow-sm">
+              <div className="w-14 h-14 rounded-2xl bg-[#e6f7f5] flex items-center justify-center text-[#23ACA5]">
+                <CodepenOutlined className="text-3xl" />
               </div>
               <div>
-                <h4 className="font-bold text-gray-800">Reusable materials</h4>
-                <p className="text-xs text-gray-500">
+                <h4 className="font-bold text-xl text-gray-800">
+                  Reusable materials
+                </h4>
+                <p className="text-gray-500">
                   Sustainability is at the core of how we operate we actively
                   work
                 </p>
               </div>
             </div>
-            <div className="flex items-start gap-4 p-4 border border-gray-100 rounded-lg shadow-sm">
-              <div className="text-[#23ACA5] text-2xl mt-1">
-                <EnvironmentOutlined />
+            <div className="flex items-start gap-4 p-6 border border-gray-100 rounded-2xl shadow-sm">
+              <div className="w-14 h-14 rounded-2xl bg-[#e6f7f5] flex items-center justify-center text-[#23ACA5]">
+                <EnvironmentOutlined className="text-3xl" />
               </div>
               <div>
-                <h4 className="font-bold text-gray-800">Reusable materials</h4>
-                <p className="text-xs text-gray-500">
+                <h4 className="font-bold text-xl text-gray-800">
+                  Reusable materials
+                </h4>
+                <p className="text-gray-500">
                   Sustainability is at the core of how we operate we actively
                   work
                 </p>

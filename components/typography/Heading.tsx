@@ -16,8 +16,7 @@ const Heading = ({
   const Tag = `h${level}` as React.ElementType;
 
   // Base styles: Inter font, weight 600, size 42px (md), 32px (mobile)
-  const baseStyles =
-    "font-semibold text-2xl lg:text-3xl leading-tight font-sans";
+  const baseStyles = "font-bold text-2xl lg:text-3xl leading-tight font-sans";
   const colorStyle = color ? `text-[${color}]` : "text-gray-900";
 
   return (

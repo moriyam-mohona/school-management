@@ -1,24 +1,24 @@
-import Image from 'next/image';
-import Heading from '@/components/typography/Heading';
+import Image from "next/image";
 
 const SupportHero = () => {
   return (
-    <section className="relative h-[400px]">
-        <div className="absolute inset-0 z-0">
-             <Image 
-                src="https://images.unsplash.com/photo-1529156069898-1d9663777d40?q=80&w=2071&auto=format&fit=crop" 
-                alt="Support Team" 
-                fill
-                className="object-cover object-top"
-                priority
-            />
-             <div className="absolute inset-0 bg-black/40"></div>
-        </div>
-        
-        <div className="relative z-10 h-full flex flex-col items-center justify-center text-center max-w-[1440px] mx-auto px-6">
-            <Heading level={1} className="text-white mb-2">Support</Heading>
-            <Heading level={2} className="text-white text-xl md:text-2xl font-normal opacity-90">We're here to help</Heading>
-        </div>
+    <section className="relative h-100 flex items-center justify-center text-center text-white">
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="/images/school-banner.png"
+          alt="University Campus"
+          fill
+          className="object-cover object-top"
+          priority
+        />
+        <div className="absolute inset-0 bg-black/60"></div>
+      </div>
+
+      <div className="relative z-10 max-w-200 px-6">
+        <h2 className="font-medium mb-4 text-white text-5xl text-center leading-tight">
+          Support
+        </h2>
+      </div>
     </section>
   );
 };

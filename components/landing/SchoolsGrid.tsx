@@ -4,31 +4,26 @@ import Heading from "@/components/typography/Heading";
 const schools = [
   {
     name: "Heritage Academy",
-    logo: "https://placehold.co/200x100?text=Heritage+Academy",
+    logo: "/images/dummy-school-one.png",
   },
-  { name: "University", logo: "https://placehold.co/200x100?text=University" },
+  { name: "University", logo: "/images/dummy-school-two.png" },
   {
     name: "State University",
-    logo: "https://placehold.co/200x100?text=State+University",
+    logo: "/images/dummy-school-three.png",
   },
   {
     name: "UC Santa Barbara",
-    logo: "https://placehold.co/200x100?text=UC+Santa+Barbara",
+    logo: "/images/dummy-school-four.png",
   },
   {
     name: "Goucher College",
-    logo: "https://placehold.co/200x100?text=Goucher",
+    logo: "/images/dummy-school-one.png",
   },
-  { name: "Boston College", logo: "https://placehold.co/200x100?text=Boston" },
+  { name: "Boston College", logo: "/images/dummy-school-two.png" },
   {
     name: "Wake Forest",
-    logo: "https://placehold.co/200x100?text=Wake+Forest",
+    logo: "/images/dummy-school-three.png",
   },
-  { name: "Georgetown", logo: "https://placehold.co/200x100?text=Georgetown" },
-  { name: "NYU", logo: "https://placehold.co/200x100?text=NYU" },
-  { name: "UCLA", logo: "https://placehold.co/200x100?text=UCLA" },
-  { name: "Stanford", logo: "https://placehold.co/200x100?text=Stanford" },
-  { name: "MIT", logo: "https://placehold.co/200x100?text=MIT" },
 ];
 
 const SchoolsGrid = () => {
@@ -51,7 +46,7 @@ const SchoolsGrid = () => {
             (school, index) => (
               <div
                 key={index}
-                className="bg-white p-4 rounded-xl shadow-sm w-48 h-28 flex items-center justify-center border border-gray-100 shrink-0"
+                className="bg-white p-4 rounded-xl shadow-sm w-48 h-36 flex items-center justify-center border border-gray-100 shrink-0"
               >
                 <Image
                   src={school.logo}
