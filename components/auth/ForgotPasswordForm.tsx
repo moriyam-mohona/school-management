@@ -38,7 +38,7 @@ const ForgotPasswordForm = () => {
       </Link>
 
       <div className="mb-8">
-        <h1 className="text-3xl font-bold mb-2">Forget your Password</h1>
+        <h1 className="text-3xl font-bold mb-2 text-black">Forget your Password</h1>
         <p className="text-gray-500">
           An authentication code has been sent to your email.
         </p>

@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Form, Input, Select, Button, Radio, Checkbox, message } from "antd";
-import { ReadOutlined } from "@ant-design/icons";
+import { LeftOutlined, ReadOutlined } from "@ant-design/icons";
 import Link from "next/link";
 import { signUpSchema, SignUpInput } from "@/lib/validations";
 
@@ -31,6 +31,12 @@ const SignUpForm = () => {
 
   return (
     <div className="bg-white p-8 md:p-12 rounded-xl shadow-lg w-full max-w-3xl border border-gray-100">
+          <Link
+        href="/"
+        className="flex items-center gap-1 text-gray-500 mb-8 hover:text-black"
+      >
+        <LeftOutlined /> Back to Home
+      </Link>
       <h1 className="text-3xl font-bold mb-8 text-black">Create an Account</h1>
 
       <Form
@@ -63,23 +69,31 @@ const SignUpForm = () => {
 
         {/* Role Selection */}
         <div className="mb-6">
-          <label className="block text-lg font-bold text-gray-800 mb-3">
-            Are you student or parents ?
+          <label className="block text-xl font-semibold text-gray-800 mb-3">
+            Are you student or parent ?
           </label>
           <Radio.Group
             value={role}
             onChange={(e) => setRole(e.target.value)}
-            className="flex gap-4"
+            className="flex gap-1 bg-[#23ACA51A] p-1 rounded-md"
           >
             <Radio.Button
               value="student"
-              className={`w-24 text-center rounded-md border-0 ${role === "student" ? "!bg-[#effcfb] !text-[#23ACA5] !border-[#23ACA5] font-bold" : "bg-gray-50 text-gray-500"}`}
+              className={`w-28 text-center rounded-md border-0 shadow-none before:!bg-transparent ${
+                role === "student"
+                  ? "!bg-white !text-gray-900 font-semibold shadow-sm"
+                  : "!bg-transparent !text-gray-500"
+              }`}
             >
               Student
             </Radio.Button>
             <Radio.Button
               value="parent"
-              className={`w-24 text-center rounded-md border-0 ${role === "parent" ? "!bg-[#effcfb] !text-[#23ACA5] !border-[#23ACA5] font-bold" : "bg-gray-50 text-gray-500"}`}
+              className={`w-28 text-center rounded-md border-0 shadow-none before:!bg-transparent ${
+                role === "parent"
+                  ? "!bg-white !text-gray-900 font-semibold shadow-sm"
+                  : "!bg-transparent !text-gray-500"
+              }`}
             >
               Parent
             </Radio.Button>
@@ -153,9 +167,9 @@ const SignUpForm = () => {
         >
           <Checkbox className="text-gray-600">
             I agree to the storage scholars{" "}
-            <span className="text-[#23ACA5] font-bold">
+            <Link href="/" className="text-[#23ACA5] font-bold hover:underline">
               terms & Conditions.
-            </span>
+            </Link>
             <br />
             <span className="text-sm">
               I agree to receive follow-up marketing communications with

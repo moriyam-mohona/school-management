@@ -4,7 +4,7 @@ import React from "react";
 import { Form, Input, Button, Checkbox, message } from "antd";
 import Link from "next/link";
 import { ZodError } from "zod";
-import { EyeInvisibleOutlined, EyeTwoTone } from "@ant-design/icons";
+import { EyeInvisibleOutlined, EyeTwoTone, LeftOutlined } from "@ant-design/icons";
 import { loginSchema, LoginInput } from "@/lib/validations";
 
 const LoginForm = () => {
@@ -45,8 +45,14 @@ const LoginForm = () => {
   return (
     <div className="w-full max-w-md p-8">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold mb-2">Welcome back</h1>
-        <p className="text-gray-500">
+                      <Link
+        href="/"
+        className="flex items-center gap-1 text-gray-500 mb-8 hover:text-black"
+      >
+        <LeftOutlined /> Back to Home
+      </Link>
+        <h1 className="text-3xl font-bold mb-2 text-black">Welcome back</h1>
+        <p className="text-gray-500!">
           Welcome back! Please enter your details.
         </p>
       </div>
@@ -63,7 +69,7 @@ const LoginForm = () => {
           name="email"
           rules={[{ validator: createValidator("email") }]}
         >
-          <Input placeholder="Enter your email" />
+          <Input placeholder="Enter your email" className="h-12!" />
         </Form.Item>
 
         <Form.Item
@@ -76,6 +82,7 @@ const LoginForm = () => {
             iconRender={(visible) =>
               visible ? <EyeTwoTone /> : <EyeInvisibleOutlined />
             }
+             className="h-12!"
           />
         </Form.Item>
 

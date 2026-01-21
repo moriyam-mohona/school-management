@@ -34,7 +34,7 @@ const SetPasswordForm = () => {
   return (
     <div className="w-full max-w-md p-8">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold mb-2">Set a password</h1>
+        <h1 className="text-3xl font-bold mb-2 text-black">Set a password</h1>
         <p className="text-gray-500">
           Your previous password has been reseted. Please set a new password for
           your account.

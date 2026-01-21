@@ -12,10 +12,10 @@ export default function LoginPage() {
       {/* Left Side - Image */}
       <div className="hidden lg:block w-1/2 relative bg-gray-100">
          <Image 
-            src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?q=80&w=2074&auto=format&fit=crop"
+            src="/images/login.png"
             alt="Students Moving"
             fill
-            className="object-cover"
+            className="object-cover p-4 rounded-xl!"
             priority
          />
       </div>
